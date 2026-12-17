@@ -1,4 +1,4 @@
-# Templates & Worked Example — AI Social Media (AI-04)
+# Templates & Worked Example - AI Social Media
 
 Tài liệu này cung cấp các mẫu lịch đăng, khung viết bài đa nền tảng và một ví dụ hoàn chỉnh bằng tiếng Việt cho kỹ năng `ai-social-media`.
 
@@ -21,15 +21,15 @@ Tài liệu này cung cấp các mẫu lịch đăng, khung viết bài đa nề
 ## Template 2: Khung Viết Bài Chuẩn + A/B Captioning
 
 ```markdown
-### [Tên Bài Viết] — Nền tảng: [Facebook / Instagram / LinkedIn / Threads / Zalo OA]
+### [Tên Bài Viết] - Nền tảng: [Facebook / Instagram / LinkedIn / Threads / Zalo OA]
 **Gợi ý Visual**: [Mô tả ngắn ảnh/video/carousel]
 
 **Hook A (Đánh vào nỗi đau)**: [Câu mở <= 15 từ nêu vấn đề bức xúc]
 **Hook B (Đánh vào lợi ích/con số)**: [Câu mở <= 15 từ nêu kết quả đạt được]
 
 **Body (PAS)**:
-- [1–2 dòng đồng cảm với vấn đề của người đọc]
-- [2–3 gạch đầu dòng giải pháp/điểm nổi bật của sản phẩm]
+- [1-2 dòng đồng cảm với vấn đề của người đọc]
+- [2-3 gạch đầu dòng giải pháp/điểm nổi bật của sản phẩm]
 - [1 dòng chứng thực, bảo hành hoặc cam kết cụ thể]
 
 **CTA (1 hành động duy nhất)**: [Ví dụ: Nhắn tin chữ "QUAN TÂM" để nhận bảng giá chi tiết]
@@ -42,7 +42,7 @@ Tài liệu này cung cấp các mẫu lịch đăng, khung viết bài đa nề
 ## Worked Example (Tiếng Việt): Fanpage Tiệm Cà Phê Rang Xay **MộcBean**
 
 ### 1. Bối cảnh
-- **Thương hiệu**: MộcBean — bán cà phê hạt rang mộc và túi lọc tiện lợi cho dân văn phòng.
+- **Thương hiệu**: MộcBean - bán cà phê hạt rang mộc và túi lọc tiện lợi cho dân văn phòng.
 - **Mục tiêu tuần**: Ra mắt gói "Cà phê Túi Lọc Sáng Nhanh", tăng tương tác tự nhiên và kéo đơn dùng thử trên Facebook Fanpage.
 
 ### 2. Lịch Nội dung 4 Bài Tiêu biểu
@@ -53,7 +53,7 @@ Tài liệu này cung cấp các mẫu lịch đăng, khung viết bài đa nề
 | Thứ 4 | 12:00 | Social Proof | Video 30s | Quay cảnh nhân viên văn phòng pha túi lọc mất đúng 60 giây | View & Click |
 | Thứ 6 | 11:30 | Conversion | Bộ 3 ảnh | Mở bán Combo Dùng Thử 10 gói túi lọc | Inbox / Đơn hàng |
 
-### 3. Bài Viết Chi Tiết (Bài Thứ 6 — Conversion + A/B Captioning)
+### 3. Bài Viết Chi Tiết (Bài Thứ 6 - Conversion + A/B Captioning)
 - **Gợi ý Visual**: Ảnh cận cảnh ly cà phê đen đá đổ lên từ túi lọc trên bàn làm việc có laptop, ánh nắng sáng.
 - **Hook A (Nỗi đau)**: *Mất 25 phút chờ ship cà phê sáng mà vị vẫn nhạt như nước dão?*
 - **Hook B (Lợi ích)**: *Chỉ 60 giây có ngay ly Arabica Cầu Đất rang mộc chuẩn gu ngay tại bàn làm việc!*
@@ -64,7 +64,7 @@ Tài liệu này cung cấp các mẫu lịch đăng, khung viết bài đa nề
 > Túi lọc MộcBean giúp bạn tự pha một ly cà phê nguyên chất trong đúng 1 phút:
 > - 100% hạt Arabica & Robusta rang mộc, không hương liệu, không bơ tẩm.
 > - Chỉ cần 150ml nước sôi, không cần phin, không cần dọn bã.
-> - Chi phí chỉ từ 9.000đ/ly — tiết kiệm 70% so với gọi app mỗi sáng.
+> - Chi phí chỉ từ 9.000đ/ly - tiết kiệm 70% so với gọi app mỗi sáng.
 >
 > Tuần này, MộcBean tặng riêng **Combo Dùng Thử 10 gói giá chỉ 89.000đ** (Freeship đơn đầu tiên).
 

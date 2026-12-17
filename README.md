@@ -1,6 +1,6 @@
-# AI Social Media (`AI-04`)
+# AI Social Media
 
-> **Viết bài và lên lịch đăng trên mạng xã hội.** — Dành cho **Quản trị viên fanpage** | Phân nhóm: **Ưu tiên #5 (AI Social Media)** | Danh mục: `Popular, Marketing, Writing`
+> **Viết bài và lên lịch đăng trên mạng xã hội.** - Dành cho **Quản trị viên fanpage** | Phân nhóm: **Ưu tiên #5 (AI Social Media)** | Danh mục: `Popular, Marketing, Writing`
 
 Viết bài và lên lịch đăng trên mạng xã hội.
 
@@ -15,15 +15,16 @@ Viết bài và lên lịch đăng trên mạng xã hội.
 
 ## Quy trình thực hiện (Workflow)
 
-1. **Education (Giáo dục / Kiến thức — 35%)**: Mẹo sử dụng, giải đáp hiểu lầm thường gặp, checklist, hướng dẫn chuyên môn giúp khách hàng tự giải quyết vấn đề.
-2. **Entertainment / Engagement (Giải trí / Tương tác — 25%)**: Tình huống hài hước ngành hàng, câu hỏi mở, mini-poll, meme tinh tế kích thích bình luận và tag bạn bè.
-3. **Social Proof (Bằng chứng xã hội — 20%)**: Phản hồi khách hàng, case study thực tế, hậu trường sản xuất/đóng gói, số liệu đạt được để xây dựng niềm tin.
-4. **Conversion (Chuyển đổi / Bán hàng — 20%)**: Giới thiệu sản phẩm, ưu đãi có thời hạn, so sánh gói dịch vụ, kêu gọi inbox hoặc đặt hàng trực tiếp.
+1. Phân bổ 4 Trụ cột Nội dung (4-Pillar Content Mix)
+2. Định dạng Chuẩn từng Nền tảng (Platform Formatting)
+3. Lập Bảng Lịch Nội dung (Content Calendar)
+4. Công thức Viết Bài & Quy tắc Hook - Body - CTA - Hashtag
+5. Đo lường Tương tác & A/B Captioning
 
 ## Tài liệu bên trong
 
-- [skills/ai-social-media/SKILL.md](./skills/ai-social-media/SKILL.md) — Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
-- [skills/ai-social-media/references/templates.md](./skills/ai-social-media/references/templates.md) — Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
+- [skills/ai-social-media/SKILL.md](./skills/ai-social-media/SKILL.md) - Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
+- [skills/ai-social-media/references/templates.md](./skills/ai-social-media/references/templates.md) - Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
 
 ---
 
@@ -45,5 +46,5 @@ Chép thư mục `skills/ai-social-media/` vào thư mục skills tương ứng 
 
 ## Giấy phép
 
-Phát hành theo giấy phép **[MIT License](./LICENSE)** — Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
+Phát hành theo giấy phép **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
 Thuộc bộ sưu tập [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).
