@@ -1,6 +1,6 @@
 {
   "name": "ai-social-media",
-  "displayName": "AI Social Media - Viết bài và lên lịch đăng trên mạng xã hội",
+  "displayName": "AI Social Media - Write posts and schedule social media calendars | Viết bài và lên lịch đăng trên mạng xã hội",
   "version": "1.0.0",
   "author": {
     "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-social-media",
   "homepage": "https://github.com/vbc-official/ai-social-media",
-  "description": "Viết bài và lên lịch đăng trên mạng xã hội. Dành cho Quản trị viên fanpage.",
+  "description": "Write posts and schedule social media calendars. Viết bài và lên lịch đăng trên mạng xã hội. Target: Fanpage Admins / Quản trị viên fanpage.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Khi người dùng cần lên kế hoạch bài đăng tuần/tháng cho fanpage hoặc đa kênh mạng xã hội",

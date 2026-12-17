@@ -14,6 +14,8 @@ metadata:
 
 # AI Social Media
 
+> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+
 Kỹ năng này giúp quản trị viên fanpage và đội ngũ marketing xây dựng lịch nội dung có hệ thống theo tỷ lệ 4 trụ cột, viết bài đúng chuẩn hiển thị từng nền tảng và thiết kế biến thể A/B để tối ưu tương tác lẫn tỷ lệ chuyển đổi.
 
 ## Khi nào kích hoạt (When to Use)
