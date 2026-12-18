@@ -1,15 +1,7 @@
 ---
 name: ai-social-media
-description: Lập kế hoạch nội dung 4 trụ cột, viết bài chuẩn format cho Facebook Fanpage, Instagram, Threads, LinkedIn, Zalo OA, lên lịch đăng tuần/tháng và tối ưu A/B captioning.
-metadata:
-  code: AI-04
-  title: "AI Social Media"
-  group: "Tiềm năng"
-  priority: 5
-  score: 5
-  target_users: "Quản trị viên fanpage"
-  menu_categories: ["Popular", "Marketing", "Writing"]
-  version: "1.0.0"
+description: >-
+  Use when applying AI Social Media: Lập kế hoạch nội dung 4 trụ cột, viết bài chuẩn format cho Facebook Fanpage, Instagram, Threads, LinkedIn, Zalo OA, lên lịch đăng tuần/tháng và tối ưu A/B captioning.
 ---
 
 # AI Social Media

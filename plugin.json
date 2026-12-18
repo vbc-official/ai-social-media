@@ -7,7 +7,7 @@
     "url": "https://github.com/vbc-official"
   },
   "repository": "https://github.com/vbc-official/ai-social-media",
-  "homepage": "https://github.com/vbc-official/ai-social-media",
+  "homepage": "https://github.com/vbc-official",
   "description": "Write posts and schedule social media calendars. Viết bài và lên lịch đăng trên mạng xã hội. Target: Fanpage Admins / Quản trị viên fanpage.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
