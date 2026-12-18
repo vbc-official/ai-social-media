@@ -55,6 +55,14 @@ Copy `skills/ai-social-media/` into `~/.gemini/config/skills/`, `~/.claude/skill
 - *"Khi cần viết bài truyền thông sản phẩm, bài chia sẻ kiến thức, bài bắt trend hoặc bài kéo tương tác"*
 - *"Khi cần chuyển thể một thông điệp cốt lõi sang nhiều nền tảng khác nhau (Facebook, Instagram, Threads, LinkedIn, Zalo OA)"*
 
+## English Overview & Agent Prompts
+
+- **Summary:** Write posts and schedule social media calendars
+- **Target Audience:** Fanpage Admins
+- **Operating Manual:** See [skills/ai-social-media/SKILL.md](./skills/ai-social-media/SKILL.md) for full English/Vietnamese instructions, smart defaults, and validation checklists.
+- **Sample English Prompts:**
+- *"Use ai-social-media to write posts and schedule social media calendars."*
+
 ---
 
 ## License / Giấy phép

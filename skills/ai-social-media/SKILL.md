@@ -1,7 +1,7 @@
 ---
 name: ai-social-media
 description: >-
-  Use when applying AI Social Media: Lập kế hoạch nội dung 4 trụ cột, viết bài chuẩn format cho Facebook Fanpage, Instagram, Threads, LinkedIn, Zalo OA, lên lịch đăng tuần/tháng và tối ưu A/B captioning.
+  Use when you need to write posts and schedule social media calendars | Kích hoạt khi cần viết bài và lên lịch đăng trên mạng xã hội.
 ---
 
 # AI Social Media

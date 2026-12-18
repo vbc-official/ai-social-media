@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-social-media",
   "homepage": "https://github.com/vbc-official",
-  "description": "Write posts and schedule social media calendars. Viết bài và lên lịch đăng trên mạng xã hội. Target: Fanpage Admins / Quản trị viên fanpage.",
+  "description": "Write posts and schedule social media calendars | Viết bài và lên lịch đăng trên mạng xã hội",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Khi người dùng cần lên kế hoạch bài đăng tuần/tháng cho fanpage hoặc đa kênh mạng xã hội",
